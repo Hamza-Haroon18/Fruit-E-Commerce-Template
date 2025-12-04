@@ -1,0 +1,107 @@
+.nav-bar1
+{
+    /* background-color: chartreuse; */
+    /* color: white; */
+    /* margin-top: 30px; */
+    border-radius: 45px;
+}
+.icon
+{
+    font-size: x-large;
+    /* color: green; */
+    /* border: 1px solid black; */
+}
+.image
+{
+    border: 1px solid black;
+    object-fit: cover;
+}
+.nav-bar3
+{
+    /* background-color: rgb(241, 234, 234); */
+}
+.nav-bar3 img {
+    /* background-color: gray; */
+    height: 300px;
+    width: auto; 
+}
+/* .organic_hover .col-2:hover, .organic_hover .col-3:hover
+{
+    background-color: yellow;
+} */
+
+.organic_hover .col-2, .organic_hover .col-3 {
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    background-color: rgb(197, 196, 196);
+}
+
+.organic_hover .col-2:hover, .organic_hover .col-3:hover {
+    background-color: yellow;
+}
+.organic_product {
+    height: 400px;
+  }
+  
+  .column-box {
+    /* border: 1px solid black; */
+    height: 400px;
+    /* margin-right: 1px; */
+  }
+  .cart
+  {
+    color: green;
+    /* display: inline-block; */
+    width: 150px;
+    border-radius: 45px;
+    border: 1px solid salmon;
+  }
+
+  .parent-container
+  {
+    justify-content: flex-end;
+    display: flex;
+    /* margin-bottom: 1000px; */
+  }
+  .seller
+  {
+    color: gray;
+
+  }
+  .seller_product
+  {
+    height: 350px;
+    /* border: 1px solid salmon ; */
+  }
+  /* .reviews
+  {
+    height: 300px;
+    border: 1px solid salmon ;
+  }
+  .reviews_border
+  {
+    height: 25px;
+  } */
+  .reviews {
+    min-height: 300px; 
+}
+
+.review-item {
+    display: flex; 
+    flex-direction: column;
+}
+
+.review-content {
+   
+    border-bottom: 3px solid yellow; 
+}
+.details
+{
+  height: 500px;
+ /* border:  8px solid black ; */
+ /* margin-top: 500px; */
+}
+.search
+{
+  /* border-radius: 45px; */
+}
